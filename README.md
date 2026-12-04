@@ -1,12 +1,17 @@
 # C
 
-Programming fundamentals and exercises in C.
+Data structures and algorithms in C.
 
 ## Objective
 
-This repository documents my progress in C through organized exercises, focusing on programming logic and data structures.
+Study and practice essential concepts of data structures and algorithms, with this repository containing selected exercises from those studies.
 
 ## Structure
 
-- `01-programming-logic`: programming fundamentals and language practice.
-- `02-data-structures`: data structures implemented in C.
+- `01-pointers-and-memory`
+- `02-linked-lists`
+- `03-stacks-and-queues`
+- `04-searching-and-sorting`
+- `05-hash-tables`
+- `06-trees`
+- `07-graphs`
