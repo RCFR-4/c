@@ -9,4 +9,4 @@ This repository documents my progress in C through organized exercises, focusing
 ## Structure
 
 - `01-programming-logic`: programming fundamentals and language practice.
-- `02-data-structures`: data structures implemented in C (planned).
+- `02-data-structures`: data structures implemented in C.
